@@ -1,0 +1,16 @@
+{
+  "name": "duo-sync",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8799",
+    "test": "node --test test/unit.test.js",
+    "e2e": "node test/e2e.js",
+    "db:local": "wrangler d1 execute duo-sync --local --file schema.sql",
+    "db:remote": "wrangler d1 execute duo-sync --remote --file schema.sql",
+    "stats": "wrangler d1 execute duo-sync --remote --file stats.sql",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": { "qrcode-generator": "^1.4.4" },
+  "devDependencies": { "wrangler": "^4" }
+}
