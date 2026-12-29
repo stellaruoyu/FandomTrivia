@@ -1,0 +1,10 @@
+{
+  "name": "duo-sync",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": true },
+  "d1_databases": [{ "binding": "DB", "database_name": "duo-sync", "database_id": "e980ebf6-2370-4219-97d0-668cd8d6641d" }],
+  "routes": [{ "pattern": "duo.fandom-trivia.com", "custom_domain": true }],
+  "workers_dev": false,
+  "observability": { "enabled": true }
+}
