@@ -1,0 +1,16 @@
+{
+  "name": "life-grid",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8798",
+    "test": "node --test test/unit.test.js",
+    "e2e": "node test/e2e.js",
+    "db:local": "wrangler d1 execute life-grid --local --file schema.sql",
+    "db:remote": "wrangler d1 execute life-grid --remote --file schema.sql",
+    "stats": "wrangler d1 execute life-grid --remote --file stats.sql",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": { "qrcode-generator": "^1.4.4" },
+  "devDependencies": { "wrangler": "^4" }
+}
