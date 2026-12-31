@@ -1,0 +1,15 @@
+{
+  "name": "rare-themes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8800",
+    "test": "node --test test/core.test.js",
+    "deploy": "wrangler deploy",
+    "e2e": "node test/e2e.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4",
+    "jsdom": "^25"
+  }
+}

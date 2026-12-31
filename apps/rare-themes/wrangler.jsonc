@@ -1,0 +1,13 @@
+{
+  // Static only: no Worker code, no database, no paid bindings. The host name picks the theme in app.js.
+  "name": "rare-themes",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "public", "not_found_handling": "single-page-application" },
+  "routes": [
+    { "pattern": "pair.fandom-trivia.com", "custom_domain": true },
+    { "pattern": "lunar.fandom-trivia.com", "custom_domain": true },
+    { "pattern": "emoji.fandom-trivia.com", "custom_domain": true },
+    { "pattern": "longshot.fandom-trivia.com", "custom_domain": true }
+  ],
+  "workers_dev": false
+}
