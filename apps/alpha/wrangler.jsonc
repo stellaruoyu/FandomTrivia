@@ -1,0 +1,8 @@
+{
+  // Static only. Lists every experiment running on a fandom-trivia.com subdomain.
+  "name": "fandom-alpha",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "public" },
+  "routes": [{ "pattern": "alpha.fandom-trivia.com", "custom_domain": true }],
+  "workers_dev": false
+}
